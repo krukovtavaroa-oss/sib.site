@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SIB - Sistema de Inteligência</title>
+<style>
+body{
+margin:0;
+background:#05070a;
+color:#dfe6e9;
+font-family:Arial, Helvetica, sans-serif;
+overflow:hidden;
+}
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 25px;
+background:#000;
+border-bottom:1px solid #1f2a33;
+}
+.brand{
+display:flex;
+align-items:center;
+gap:10px;
+}
+.brand h1{
+font-size:18px;
+letter-spacing:3px;
+color:#ff2d2d;
+}
+.status{
+font-size:12px;
+color:#00ff88;
+}
+.container{
+display:grid;
+grid-template-columns:260px 1fr 300px;
+height:100vh;
+}
+.sidebar{
+background:#070b10;
+border-right:1px solid #1f2a33;
+padding:15px;
+}
+.menu h3{
+color:#888;
+font-size:12px;
+margin-top:20px;
+}
+.menu div{
+padding:10px;
+margin:5px 0;
+background:#0d141b;
+border-radius:5px;
+cursor:pointer;
+font-size:13px;
+}
+.menu div:hover{
+background:#15202b;
+}
+.main{
+padding:20px;
+overflow:auto;
+}
+.panel{
+background:#0a1118;
+border:1px solid #1f2a33;
+padding:15px;
+border-radius:8px;
+margin-bottom:15px;
+}
+.title{
+color:#ff2d2d;
+font-size:14px;
+margin-bottom:10px;
+letter-spacing:2px;
+}
+.right{
+background:#070b10;
+border-left:1px solid #1f2a33;
+padding:15px;
+}
+.log{
+font-family:monospace;
+font-size:12px;
+color:#00ff9c;
+background:#000;
+padding:10px;
+height:200px;
+overflow:auto;
+border:1px solid #1f2a33;
+}
+.alert{
+background:#120000;
+border-left:3px solid #ff2d2d;
+padding:10px;
+margin:10px 0;
+font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<div class="brand">
+<svg width="30" height="30" viewBox="0 0 100 100">
+<polygon points="50,5 95,35 75,95 25,95 5,35" fill="#111" stroke="#ff2d2d" stroke-width="3"/>
+</svg>
+<h1>SIB SYSTEM</h1>
+</div>
+<div class="status">● SISTEMA ATIVO • MONITORAMENTO GLOBAL</div>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<div class="menu">
+<h3>NAVEGAÇÃO</h3>
+<div>📡 Painel Central</div>
+<div>🌍 Monitoramento Global</div>
+<div>🛰 Interceptações</div>
+<div>🧠 Inteligência Artificial</div>
+
+<h3>OPERAÇÕES</h3>
+<div>GRU 29155</div>
+<div>Relatórios SIGINT</div>
+<div>Análise de Ameaças</div>
+</div>
+</div>
+
+<div class="main">
+<div class="panel">
+<div class="title">PAINEL CENTRAL</div>
+Sistema SIB inicializado. Monitoramento ativo.
+</div>
+
+<div class="panel">
+<div class="title">ALERTAS</div>
+<div class="alert">Atividade suspeita detectada em rede global.</div>
+<div class="alert">Análise associada à GRU 29155 em andamento.</div>
+</div>
+</div>
+
+<div class="right">
+<div class="title">LOG</div>
+<div class="log" id="log">
+> Inicializando sistema...<br>
+> Online
+</div>
+</div>
+
+</div>
+
+<script>
+setInterval(()=>{
+document.getElementById("log").innerHTML += "<br>> atualização detectada...";
+},4000);
+</script>
+
+</body>
+</html>
